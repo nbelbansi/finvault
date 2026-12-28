@@ -20,7 +20,10 @@
     "test:api": "npm run test -w @finvault/api-tests",
     "test:e2e": "npm run test -w @finvault/e2e-tests",
     "test": "npm run test:api && npm run test:e2e",
-    "start": "npm run start -w @finvault/api"
+    "start": "npm run start -w @finvault/api",
+    "build:cloudflare": "npm run build:shared && npm run build -w @finvault/web",
+    "cf:dev": "npx wrangler dev",
+    "cf:deploy": "npx wrangler deploy"
   },
   "devDependencies": {
     "concurrently": "^9.1.2"
