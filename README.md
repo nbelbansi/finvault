@@ -79,6 +79,16 @@ cd tests/e2e && npx playwright install chromium
 npm run test:e2e
 ```
 
+## Deploy frontend to Cloudflare
+
+The `cloudflare-deployment` branch includes a Cloudflare Workers Static Assets
+configuration. It serves the React/Vite frontend on Cloudflare and proxies
+same-origin `/api/*` requests to the existing Netlify API. Neon PostgreSQL and
+the Express/Prisma backend remain on Netlify in this first deployment stage.
+
+See [docs/CLOUDFLARE_DEPLOYMENT.md](docs/CLOUDFLARE_DEPLOYMENT.md) for setup,
+required `API_ORIGIN` configuration, and security notes.
+
 ## Deploy to Netlify
 
 See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) for step-by-step Netlify + Neon setup.
